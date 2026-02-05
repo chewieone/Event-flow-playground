@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lilita+One&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="./style.css">
+        
+  </head>
+  <body>
+    <header>
+        <div class="cont">
+            <h1 class="title">Event Flow Playground</h1>
+        <h3 class="subTitle">Demonstrating Capturing Bubbling & Propagation control</h3>
+        </div>
+        
+    </header>
+    <main>
+        <div class="interact">
+           <h4>Grandparent</h4>
+            <div class="Grandparent">
+                  
+                <div class="parent">
+                   <h4>parent</h4>
+                    <button class="clkMe">click me</button>
+                </div>
+            </div>
+        </div>
+        <div class="log">
+             <div class="logContainer">
+             <h3>Event Log</h3>
+             <button class="CBtn">clear</button>
+        </div>
+        <ul class="logged"></ul>
+        <ul class="constat">
+            <li>capturing -> target ->bubbling</li>
+            <li>stopPropagation blocks parents </li>
+            <li>stopImmediatePropagation blocks sibling handlers </li>
+        </ul>
+        </div>
+       <script src="./script.js">
+        
+       </script>
+        
+    </main>
+  </body>
+</html>
